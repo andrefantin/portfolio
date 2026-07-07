@@ -26,6 +26,7 @@
   --_semantic-colors---copy-lightest: var(--_color-primitives---grey-3);
   --_semantic-colors---tag-fill: var(--_color-primitives---black-2);
   --_semantic-colors---accent-warm: var(--_color-primitives---orange);
+  --_semantic-colors---button-fill-hover: var(--_color-primitives---white);
   --_color-primitives---black: #16171d;
   --_color-primitives---black-2: #1f1c21;
   --_color-primitives---grey-1: #f2f2f2;
@@ -38,7 +39,6 @@
   --_color-primitives---orange: #eb5600;
   --_semantic-colors---button-stroke-hover: var(--_color-primitives---red);
   --_semantic-colors---buttun-label-hover: var(--_color-primitives---black);
-  --_semantic-colors---button-fill-hover: var(--_color-primitives---white);
 }
 
 .w-layout-grid {
@@ -884,6 +884,53 @@ h3 {
   margin-bottom: 1.5rem;
   padding-left: 1.5rem;
   padding-right: 1.5rem;
+}
+
+.project-link {
+  color: var(--_semantic-colors---button-fill-default);
+  text-underline-offset: .25rem;
+  text-underline-position: under;
+  cursor: pointer;
+  transition: all .25s;
+}
+
+.project-link:hover {
+  color: var(--_semantic-colors---button-fill-hover);
+  text-underline-offset: .5rem;
+}
+
+.link-wrapper {
+  margin-top: auto;
+}
+
+.icon-embed-xsmall {
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  display: flex;
+}
+
+.icon-embed-xsmall.margin-bottom {
+  margin-bottom: .25rem;
+}
+
+.title-link-wrapper {
+  grid-column-gap: .5rem;
+  grid-row-gap: .5rem;
+  color: var(--_semantic-colors---button-fill-default);
+  text-underline-offset: .25rem;
+  text-underline-position: under;
+  justify-content: flex-start;
+  align-items: center;
+  transition: all .25s;
+  display: flex;
+}
+
+.title-link-wrapper:hover {
+  color: var(--_semantic-colors---button-fill-hover);
+  text-underline-offset: .5rem;
 }
 
 @media screen and (max-width: 991px) {
